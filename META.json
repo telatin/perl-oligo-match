@@ -1,12 +1,12 @@
 {
-   "abstract" : "It's new $module",
+   "abstract" : "Match oligonucleotides (with IUPAC degeneracy) against DNA sequences",
    "author" : [
-      "Andrea Telatin <15690844+telatin@users.noreply.github.com>"
+      "Andrea Telatin"
    ],
    "dynamic_config" : 0,
    "generated_by" : "Minilla/v3.1.29, CPAN::Meta::Converter version 2.150010",
    "license" : [
-      "perl_5"
+      "unknown"
    ],
    "meta-spec" : {
       "url" : "http://search.cpan.org/perldoc?CPAN::Meta::Spec",
@@ -42,7 +42,8 @@
       },
       "runtime" : {
          "requires" : {
-            "perl" : "5.008001"
+            "BioX::Seq" : "0",
+            "perl" : "5.016"
          }
       },
       "test" : {
@@ -52,7 +53,21 @@
       }
    },
    "release_status" : "unstable",
+   "resources" : {
+      "bugtracker" : {
+         "web" : "https://github.com/telatin/perl-oligo-match/issues"
+      },
+      "homepage" : "https://github.com/telatin/perl-oligo-match",
+      "repository" : {
+         "type" : "git",
+         "url" : "https://github.com/telatin/perl-oligo-match.git",
+         "web" : "https://github.com/telatin/perl-oligo-match"
+      }
+   },
    "version" : "0.01",
+   "x_contributors" : [
+      "Andrea Telatin <15690844+telatin@users.noreply.github.com>"
+   ],
    "x_serialization_backend" : "JSON::PP version 4.16",
    "x_static_install" : 1
 }
